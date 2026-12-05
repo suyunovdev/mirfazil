@@ -21,16 +21,16 @@ addButtons.forEach(function (btn) {
   btn.addEventListener("click", function () {
     cart = cart + 1;
     cartCount.textContent = cart;
-    showToast("✅ " + btn.dataset.name + " savatga qo'shildi");
+    showToast(btn.dataset.name + " savatga qo'shildi");
   });
 });
 
 // Savat tugmasi bosilganda nechta mahsulot borligini aytamiz
 cartBtn.addEventListener("click", function () {
   if (cart === 0) {
-    showToast("🧺 Savat hozircha bo'sh");
+    showToast("Savat hozircha bo'sh");
   } else {
-    showToast("🧺 Savatda " + cart + " ta mahsulot bor");
+    showToast("Savatda " + cart + " ta mahsulot bor");
   }
 });
 
@@ -74,6 +74,6 @@ form.addEventListener("submit", function (event) {
   }
 
   formMsg.style.color = "#4ade80";
-  formMsg.textContent = "Rahmat! Tez orada sizga qo'ng'iroq qilamiz 📞";
+  formMsg.textContent = "Rahmat! Tez orada sizga qo'ng'iroq qilamiz";
   form.reset();
 });

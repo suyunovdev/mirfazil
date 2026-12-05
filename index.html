@@ -12,7 +12,7 @@
   <header class="header">
     <div class="container header__inner">
       <a href="#" class="logo">
-        <span class="logo__icon">🛒</span>
+        <svg class="logo__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-1.8 9.2a2 2 0 0 1-2 1.6H6.8a2 2 0 0 1-2-1.6L3 9Z"/><path d="M8 9 12 3l4 6"/></svg>
         <span>Mirfazil <b>Market</b></span>
       </a>
 
@@ -24,7 +24,8 @@
       </nav>
 
       <button class="cart-btn" id="cartBtn">
-        <span>🧺 Savat</span>
+        <svg class="cart-btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-1.8 9.2a2 2 0 0 1-2 1.6H6.8a2 2 0 0 1-2-1.6L3 9Z"/><path d="M8 9 12 3l4 6"/></svg>
+        <span>Savat</span>
         <span class="cart-count" id="cartCount">0</span>
       </button>
     </div>
@@ -34,7 +35,10 @@
   <section class="hero">
     <div class="container hero__inner">
       <div class="hero__text">
-        <span class="badge">🚚 2 soat ichida yetkazib beramiz</span>
+        <span class="badge">
+          <svg class="badge__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.7"/><circle cx="17.5" cy="18" r="1.7"/></svg>
+          2 soat ichida yetkazib beramiz
+        </span>
         <h1>Xarid qiling <span class="highlight">uydan chiqmasdan</span></h1>
         <p class="hero__sub">
           Yangi sabzavot, meva, non va uy uchun kerakli hamma narsa —
@@ -47,16 +51,16 @@
         <div class="hero__stats">
           <div><strong>12 000+</strong><span>xaridor</span></div>
           <div><strong>2 soat</strong><span>yetkazish</span></div>
-          <div><strong>4.9 ★</strong><span>baholash</span></div>
+          <div><strong>4.9 / 5</strong><span>baholash</span></div>
         </div>
       </div>
 
       <div class="hero__art">
         <div class="hero__circle">
-          <span class="hero__emoji">🥑</span>
-          <span class="float float--1">🍎</span>
-          <span class="float float--2">🥖</span>
-          <span class="float float--3">🥛</span>
+          <img class="hero__photo" src="images/hero.jpg" alt="Yangi uzilgan avokado" />
+          <img class="float float--1" src="images/olma.jpg" alt="Qizil olma" />
+          <img class="float float--2" src="images/non.jpg" alt="Tandir non" />
+          <img class="float float--3" src="images/sut.jpg" alt="Bir stakan sut" />
         </div>
       </div>
     </div>
@@ -70,22 +74,22 @@
 
       <div class="categories">
         <div class="category">
-          <span class="category__icon">🥦</span>
+          <img class="category__icon" src="images/sabzavot.jpg" alt="Sabzavot va meva savati" />
           <h3>Sabzavot &amp; meva</h3>
           <p>Har kuni yangi</p>
         </div>
         <div class="category">
-          <span class="category__icon">🍞</span>
+          <img class="category__icon" src="images/non-sut.jpg" alt="Tandirda pishirilgan non" />
           <h3>Non &amp; sut</h3>
           <p>Ertalabki non</p>
         </div>
         <div class="category">
-          <span class="category__icon">🥩</span>
+          <img class="category__icon" src="images/gosht.jpg" alt="Yangi go'sht" />
           <h3>Go'sht &amp; baliq</h3>
           <p>Sovuq holda</p>
         </div>
         <div class="category">
-          <span class="category__icon">🧴</span>
+          <img class="category__icon" src="images/uy.jpg" alt="Uy uchun tozalash vositalari" />
           <h3>Uy uchun</h3>
           <p>Tozalash vositalari</p>
         </div>
@@ -102,7 +106,7 @@
       <div class="products">
 
         <article class="product">
-          <div class="product__img">🍅</div>
+          <img class="product__img" src="images/pomidor.jpg" alt="Pomidor" />
           <span class="product__tag">Chegirma</span>
           <h3 class="product__name">Pomidor</h3>
           <p class="product__desc">Yangi, issiqxonadan</p>
@@ -113,7 +117,7 @@
         </article>
 
         <article class="product">
-          <div class="product__img">🍎</div>
+          <img class="product__img" src="images/olma.jpg" alt="Qizil olma" />
           <h3 class="product__name">Olma</h3>
           <p class="product__desc">Shirin, qizil olma</p>
           <div class="product__bottom">
@@ -123,7 +127,7 @@
         </article>
 
         <article class="product">
-          <div class="product__img">🥛</div>
+          <img class="product__img" src="images/sut.jpg" alt="Sut" />
           <h3 class="product__name">Sut</h3>
           <p class="product__desc">Tabiiy, 1 litr</p>
           <div class="product__bottom">
@@ -133,7 +137,7 @@
         </article>
 
         <article class="product">
-          <div class="product__img">🍞</div>
+          <img class="product__img" src="images/non.jpg" alt="Tandir non" />
           <span class="product__tag">Yangi</span>
           <h3 class="product__name">Non</h3>
           <p class="product__desc">Tandirda pishirilgan</p>
@@ -144,7 +148,7 @@
         </article>
 
         <article class="product">
-          <div class="product__img">🥚</div>
+          <img class="product__img" src="images/tuxum.jpg" alt="Tuxumlar" />
           <h3 class="product__name">Tuxum</h3>
           <p class="product__desc">10 dona, fermanik</p>
           <div class="product__bottom">
@@ -154,7 +158,7 @@
         </article>
 
         <article class="product">
-          <div class="product__img">🍌</div>
+          <img class="product__img" src="images/banan.jpg" alt="Bananlar" />
           <span class="product__tag">Chegirma</span>
           <h3 class="product__name">Banan</h3>
           <p class="product__desc">Yetilgan, shirin</p>
@@ -191,17 +195,17 @@
 
       <div class="features">
         <div class="feature">
-          <span class="feature__icon">⚡</span>
+          <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></span>
           <h3>Tez yetkazish</h3>
           <p>Buyurtma 2 soat ichida eshigingizgacha, butun Toshkent bo'ylab bepul.</p>
         </div>
         <div class="feature">
-          <span class="feature__icon">✅</span>
+          <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg></span>
           <h3>Sifat kafolati</h3>
           <p>Mahsulot yoqmasa — 100% pulingizni qaytaramiz. Oddiy va halol.</p>
         </div>
         <div class="feature">
-          <span class="feature__icon">📱</span>
+          <span class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
           <h3>Oson buyurtma</h3>
           <p>Telefon yoki kompyuterdan 1 daqiqada buyurtma bering, ro'yxatdan o'tish shart emas.</p>
         </div>
@@ -259,7 +263,7 @@
     <div class="container footer__inner">
       <div>
         <a href="#" class="logo logo--light">
-          <span class="logo__icon">🛒</span>
+          <svg class="logo__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18l-1.8 9.2a2 2 0 0 1-2 1.6H6.8a2 2 0 0 1-2-1.6L3 9Z"/><path d="M8 9 12 3l4 6"/></svg>
           <span>Mirfazil <b>Market</b></span>
         </a>
         <p class="footer__text">Uydan chiqmasdan xarid qiling.</p>
@@ -277,10 +281,10 @@
         <a href="#">Instagram</a>
       </div>
     </div>
-    <div class="container footer__copy">© 2026 Mirfazil Market. Barcha huquqlar himoyalangan.</div>
+    <div class="container footer__copy">© 2026 Mirfazil Market. Barcha huquqlar himoyalangan.<br />Rasmlar: Wikimedia Commons (bepul litsenziya).</div>
   </footer>
 
-  <div class="toast" id="toast">Mahsulot savatga qo'shildi ✅</div>
+  <div class="toast" id="toast">Mahsulot savatga qo'shildi</div>
 
   <script src="script.js"></script>
 </body>
