@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirfazil Market — Online bozor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">🛒</span>
+        <span>Mirfazil <b>Market</b></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#kategoriya">Kategoriyalar</a>
+        <a href="#mahsulotlar">Mahsulotlar</a>
+        <a href="#nega-biz">Nega biz?</a>
+        <a href="#fikrlar">Fikrlar</a>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn">
+        <span>🧺 Savat</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="badge">🚚 2 soat ichida yetkazib beramiz</span>
+        <h1>Xarid qiling <span class="highlight">uydan chiqmasdan</span></h1>
+        <p class="hero__sub">
+          Yangi sabzavot, meva, non va uy uchun kerakli hamma narsa —
+          Toshkent bo'ylab tez va bepul yetkazib berish bilan.
+        </p>
+        <div class="hero__actions">
+          <a href="#mahsulotlar" class="btn btn--primary">Xaridni boshlash</a>
+          <a href="#nega-biz" class="btn btn--ghost">Batafsil</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>12 000+</strong><span>xaridor</span></div>
+          <div><strong>2 soat</strong><span>yetkazish</span></div>
+          <div><strong>4.9 ★</strong><span>baholash</span></div>
+        </div>
+      </div>
+
+      <div class="hero__art">
+        <div class="hero__circle">
+          <span class="hero__emoji">🥑</span>
+          <span class="float float--1">🍎</span>
+          <span class="float float--2">🥖</span>
+          <span class="float float--3">🥛</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KATEGORIYALAR ===== -->
+  <section class="section" id="kategoriya">
+    <div class="container">
+      <h2 class="section__title">Kategoriyalar</h2>
+      <p class="section__sub">Kerakli bo'limni tanlang va xarid qiling</p>
+
+      <div class="categories">
+        <div class="category">
+          <span class="category__icon">🥦</span>
+          <h3>Sabzavot &amp; meva</h3>
+          <p>Har kuni yangi</p>
+        </div>
+        <div class="category">
+          <span class="category__icon">🍞</span>
+          <h3>Non &amp; sut</h3>
+          <p>Ertalabki non</p>
+        </div>
+        <div class="category">
+          <span class="category__icon">🥩</span>
+          <h3>Go'sht &amp; baliq</h3>
+          <p>Sovuq holda</p>
+        </div>
+        <div class="category">
+          <span class="category__icon">🧴</span>
+          <h3>Uy uchun</h3>
+          <p>Tozalash vositalari</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAHSULOTLAR ===== -->
+  <section class="section section--gray" id="mahsulotlar">
+    <div class="container">
+      <h2 class="section__title">Eng ko'p sotilgan</h2>
+      <p class="section__sub">Narxlar 1 kg yoki 1 dona uchun ko'rsatilgan</p>
+
+      <div class="products">
+
+        <article class="product">
+          <div class="product__img">🍅</div>
+          <span class="product__tag">Chegirma</span>
+          <h3 class="product__name">Pomidor</h3>
+          <p class="product__desc">Yangi, issiqxonadan</p>
+          <div class="product__bottom">
+            <span class="price"><s>18 000</s> 14 000 so'm</span>
+            <button class="add-btn" data-name="Pomidor">Qo'shish</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__img">🍎</div>
+          <h3 class="product__name">Olma</h3>
+          <p class="product__desc">Shirin, qizil olma</p>
+          <div class="product__bottom">
+            <span class="price">22 000 so'm</span>
+            <button class="add-btn" data-name="Olma">Qo'shish</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__img">🥛</div>
+          <h3 class="product__name">Sut</h3>
+          <p class="product__desc">Tabiiy, 1 litr</p>
+          <div class="product__bottom">
+            <span class="price">12 000 so'm</span>
+            <button class="add-btn" data-name="Sut">Qo'shish</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__img">🍞</div>
+          <span class="product__tag">Yangi</span>
+          <h3 class="product__name">Non</h3>
+          <p class="product__desc">Tandirda pishirilgan</p>
+          <div class="product__bottom">
+            <span class="price">4 000 so'm</span>
+            <button class="add-btn" data-name="Non">Qo'shish</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__img">🥚</div>
+          <h3 class="product__name">Tuxum</h3>
+          <p class="product__desc">10 dona, fermanik</p>
+          <div class="product__bottom">
+            <span class="price">23 000 so'm</span>
+            <button class="add-btn" data-name="Tuxum">Qo'shish</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__img">🍌</div>
+          <span class="product__tag">Chegirma</span>
+          <h3 class="product__name">Banan</h3>
+          <p class="product__desc">Yetilgan, shirin</p>
+          <div class="product__bottom">
+            <span class="price"><s>26 000</s> 21 000 so'm</span>
+            <button class="add-btn" data-name="Banan">Qo'shish</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AKSIYA / TAYMER ===== -->
+  <section class="promo">
+    <div class="container promo__inner">
+      <div>
+        <h2>Aksiya: 20% chegirma!</h2>
+        <p>Birinchi buyurtmangizga 20% chegirma. Aksiya tugashiga:</p>
+      </div>
+      <div class="timer" id="timer">
+        <div class="timer__box"><strong id="tHours">00</strong><span>soat</span></div>
+        <div class="timer__box"><strong id="tMinutes">00</strong><span>daqiqa</span></div>
+        <div class="timer__box"><strong id="tSeconds">00</strong><span>sekund</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEGA BIZ ===== -->
+  <section class="section" id="nega-biz">
+    <div class="container">
+      <h2 class="section__title">Nega bizni tanlashadi?</h2>
+      <p class="section__sub">Xaridorlar uchun eng muhim 3 narsa</p>
+
+      <div class="features">
+        <div class="feature">
+          <span class="feature__icon">⚡</span>
+          <h3>Tez yetkazish</h3>
+          <p>Buyurtma 2 soat ichida eshigingizgacha, butun Toshkent bo'ylab bepul.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">✅</span>
+          <h3>Sifat kafolati</h3>
+          <p>Mahsulot yoqmasa — 100% pulingizni qaytaramiz. Oddiy va halol.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">📱</span>
+          <h3>Oson buyurtma</h3>
+          <p>Telefon yoki kompyuterdan 1 daqiqada buyurtma bering, ro'yxatdan o'tish shart emas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FIKRLAR ===== -->
+  <section class="section section--gray" id="fikrlar">
+    <div class="container">
+      <h2 class="section__title">Xaridorlar fikri</h2>
+      <p class="section__sub">Haqiqiy izohlar</p>
+
+      <div class="reviews">
+        <div class="review">
+          <p class="review__text">«Sabzavotlar juda yangi keldi. Buyurtma berdim, 40 daqiqada yetib keldi. Zo'r!»</p>
+          <div class="review__author">
+            <span class="avatar">A</span>
+            <div><strong>Aziza</strong><span>Yunusobod</span></div>
+          </div>
+        </div>
+        <div class="review">
+          <p class="review__text">«Ishdan keyin bozorga borishga vaqt yo'q edi. Endi hamma xaridni shu yerdan qilaman.»</p>
+          <div class="review__author">
+            <span class="avatar">B</span>
+            <div><strong>Bekzod</strong><span>Chilonzor</span></div>
+          </div>
+        </div>
+        <div class="review">
+          <p class="review__text">«Narxlar bozordagidan qimmat emas, ustiga bepul yetkazib berishadi.»</p>
+          <div class="review__author">
+            <span class="avatar">N</span>
+            <div><strong>Nilufar</strong><span>Mirzo Ulug'bek</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container cta__inner">
+      <h2>Bugun birinchi buyurtmangizni qiling</h2>
+      <p>Ro'yxatdan o'tish kerak emas — telefon raqamingizni qoldiring, biz qo'ng'iroq qilamiz.</p>
+      <form class="cta__form" id="orderForm">
+        <input type="tel" id="phone" placeholder="+998 90 123 45 67" />
+        <button type="submit" class="btn btn--primary">Buyurtma berish</button>
+      </form>
+      <p class="form-msg" id="formMsg"></p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#" class="logo logo--light">
+          <span class="logo__icon">🛒</span>
+          <span>Mirfazil <b>Market</b></span>
+        </a>
+        <p class="footer__text">Uydan chiqmasdan xarid qiling.</p>
+      </div>
+      <div>
+        <h4>Bo'limlar</h4>
+        <a href="#kategoriya">Kategoriyalar</a>
+        <a href="#mahsulotlar">Mahsulotlar</a>
+        <a href="#fikrlar">Fikrlar</a>
+      </div>
+      <div>
+        <h4>Aloqa</h4>
+        <a href="tel:+998901234567">+998 90 123 45 67</a>
+        <a href="#">Telegram</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer__copy">© 2026 Mirfazil Market. Barcha huquqlar himoyalangan.</div>
+  </footer>
+
+  <div class="toast" id="toast">Mahsulot savatga qo'shildi ✅</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
